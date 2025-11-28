@@ -1,0 +1,15 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+solc_version = "0.8.24" 
+evm_version = "cancun" 
+
+[profile.default.zksync]
+compile = true
+startup = true
+bytecode_hash = "none" 
+
+[profile.default.zksync.solc]
+version = "1.5.3"
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
